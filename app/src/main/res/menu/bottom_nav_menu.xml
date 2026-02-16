@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_emi"
+        android:icon="@drawable/ic_cal"
+        android:title="EMI" />
+    <item
+        android:id="@+id/nav_amount"
+        android:icon="@drawable/ic_loan"
+        android:title="Amount" />
+    <item
+        android:id="@+id/nav_compare"
+        android:icon="@drawable/ic_compare"
+        android:title="Compare" />
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="Settings" />
+</menu>

@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/main_background_color">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <!-- Page Title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Compare Loans"
+                android:textSize="20sp"
+                android:textStyle="normal"
+                android:textColor="@color/settings_title_text"
+                android:fontFamily="sans-serif-medium"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="12dp"
+                tools:ignore="HardcodedText" />
+
+        <!-- Subtitle -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Compare two different loan options to find the best deal"
+            android:textColor="@color/settings_subtitle_text"
+            android:textSize="14sp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="28dp"
+            android:gravity="center"
+            android:fontFamily="sans-serif"
+            tools:ignore="HardcodedText" />
+
+        <!-- Loan Cards Horizontal Scroll Container -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            android:scrollbars="none"
+            android:overScrollMode="never">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:paddingEnd="16dp"
+                tools:ignore="RtlSymmetry">
+
+                <!-- Loan 1 Card -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cvLoan1"
+                    android:layout_width="300dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="0dp"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="8dp"
+                    app:cardBackgroundColor="@color/settings_card_background"
+                    app:cardUseCompatPadding="true">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <!-- Loan 1 Header -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginBottom="20dp"
+                            android:background="@drawable/loan_header_bg"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal"
+                            android:padding="8dp">
+
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="sans-serif-medium"
+                                android:text="LOAN 1"
+                                android:textColor="#fff"
+                                android:textSize="14sp"
+                                android:textStyle="bold"
+                                tools:ignore="HardcodedText" />
+
+                        </LinearLayout>
+
+                        <!-- Input Fields with Icons -->
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="12dp"
+                            android:hint="Principal Amount"
+                            app:boxBackgroundMode="outline"
+                            app:boxCornerRadiusBottomEnd="12dp"
+                            app:boxCornerRadiusBottomStart="12dp"
+                            app:boxCornerRadiusTopEnd="12dp"
+                            app:boxCornerRadiusTopStart="12dp"
+                            app:boxStrokeColor="@color/settings_title_text"
+                            app:hintTextColor="@color/settings_section_text"
+                            app:prefixText="৳"
+                            app:prefixTextColor="@color/settings_title_text"
+                            app:startIconDrawable="@drawable/ic_currency"
+                            app:startIconTint="@color/settings_title_text"
+                            tools:ignore="HardcodedText">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/etLoan1Amount"
+                                android:layout_width="match_parent"
+                                android:layout_height="56dp"
+                                android:fontFamily="sans-serif"
+                                android:inputType="numberDecimal"
+                                android:textSize="16sp" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="12dp"
+                            android:hint="Interest Rate"
+                            app:boxBackgroundMode="outline"
+                            app:boxCornerRadiusBottomEnd="12dp"
+                            app:boxCornerRadiusBottomStart="12dp"
+                            app:boxCornerRadiusTopEnd="12dp"
+                            app:boxCornerRadiusTopStart="12dp"
+                            app:boxStrokeColor="@color/settings_title_text"
+                            app:hintTextColor="@color/settings_section_text"
+                            app:startIconDrawable="@drawable/ic_percent"
+                            app:startIconTint="@color/settings_title_text"
+                            app:suffixText="% per annum"
+                            app:suffixTextColor="@color/settings_section_text"
+                            tools:ignore="HardcodedText">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/etLoan1Rate"
+                                android:layout_width="match_parent"
+                                android:layout_height="56dp"
+                                android:fontFamily="sans-serif"
+                                android:inputType="numberDecimal"
+                                android:textSize="16sp" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="20dp"
+                            android:hint="Loan Duration"
+                            app:boxBackgroundMode="outline"
+                            app:boxCornerRadiusBottomEnd="12dp"
+                            app:boxCornerRadiusBottomStart="12dp"
+                            app:boxCornerRadiusTopEnd="12dp"
+                            app:boxCornerRadiusTopStart="12dp"
+                            app:boxStrokeColor="@color/settings_title_text"
+                            app:hintTextColor="@color/settings_section_text"
+                            app:startIconDrawable="@drawable/ic_calendar"
+                            app:startIconTint="@color/settings_title_text"
+                            app:suffixText="months"
+                            app:suffixTextColor="@color/settings_section_text"
+                            tools:ignore="HardcodedText">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/etLoan1Tenure"
+                                android:layout_width="match_parent"
+                                android:layout_height="56dp"
+                                android:fontFamily="sans-serif"
+                                android:inputType="number"
+                                android:textSize="16sp" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <!-- Results Section -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="8dp"
+                            android:background="@drawable/result_section_bg"
+                            android:orientation="vertical"
+                            android:padding="16dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="4dp"
+                                android:fontFamily="sans-serif"
+                                android:text="Monthly EMI"
+                                android:textColor="@color/settings_subtitle_text"
+                                android:textSize="12sp"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                android:id="@+id/tvLoan1Emi"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginBottom="12dp"
+                                android:fontFamily="sans-serif-medium"
+                                android:text="৳ 0.00"
+                                android:textColor="@color/settings_title_text"
+                                android:textSize="20sp"
+                                android:textStyle="bold"
+                                tools:ignore="HardcodedText" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                tools:ignore="DisableBaselineAlignment">
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical"
+                                    tools:ignore="TooDeepLayout">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginBottom="2dp"
+                                        android:fontFamily="sans-serif"
+                                        android:text="Total Payment"
+                                        android:textColor="@color/settings_subtitle_text"
+                                        android:textSize="11sp"
+                                        tools:ignore="HardcodedText" />
+
+                                    <TextView
+                                        android:id="@+id/tvLoan1Total"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:fontFamily="sans-serif"
+                                        android:text="৳ 0.00"
+                                        android:textColor="@color/settings_title_text"
+                                        android:textSize="14sp"
+                                        tools:ignore="HardcodedText" />
+
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:gravity="end"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:layout_marginBottom="2dp"
+                                        android:fontFamily="sans-serif"
+                                        android:text="Total Interest"
+                                        android:textColor="@color/settings_subtitle_text"
+                                        android:textSize="11sp"
+                                        tools:ignore="HardcodedText" />
+
+                                    <TextView
+                                        android:id="@+id/tvLoan1Interest"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:fontFamily="sans-serif"
+                                        android:text="৳ 0.00"
+                                        android:textColor="@color/settings_title_text"
+                                        android:textSize="14sp"
+                                        tools:ignore="HardcodedText" />
+
+                                </LinearLayout>
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <!-- Loan 2 Card -->
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cvLoan2"
+                    android:layout_width="300dp"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="8dp"
+                    app:cardBackgroundColor="@color/settings_card_background"
+                    app:cardUseCompatPadding="true">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="20dp">
+
+                        <!-- Loan 2 Header -->
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginBottom="20dp"
+                            android:gravity="center_vertical"
+                            android:background="@drawable/loan_header_bg"
+                            android:padding="8dp">
+
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="LOAN 2"
+                                android:textColor="#FFFFFF"
+                                android:textSize="14sp"
+                                android:textStyle="bold"
+                                android:fontFamily="sans-serif-medium"
+                                tools:ignore="HardcodedText" />
+
+                        </LinearLayout>
+
+                        <!-- Input Fields with Icons -->
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="12dp"
+                            android:hint="Principal Amount"
+                            app:boxStrokeColor="@color/settings_title_text"
+                            app:hintTextColor="@color/settings_section_text"
+                            app:boxBackgroundMode="outline"
+                            app:boxCornerRadiusTopStart="12dp"
+                            app:boxCornerRadiusTopEnd="12dp"
+                            app:boxCornerRadiusBottomStart="12dp"
+                            app:boxCornerRadiusBottomEnd="12dp"
+                            app:startIconDrawable="@drawable/ic_currency"
+                            app:startIconTint="@color/settings_title_text"
+                            app:prefixText="৳"
+                            app:prefixTextColor="@color/settings_title_text"
+                            tools:ignore="HardcodedText">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/etLoan2Amount"
+                                android:layout_width="match_parent"
+                                android:layout_height="56dp"
+                                android:inputType="numberDecimal"
+                                android:textSize="16sp"
+                                android:fontFamily="sans-serif" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="12dp"
+                            android:hint="Interest Rate"
+                            app:boxStrokeColor="@color/settings_title_text"
+                            app:hintTextColor="@color/settings_section_text"
+                            app:boxBackgroundMode="outline"
+                            app:boxCornerRadiusTopStart="12dp"
+                            app:boxCornerRadiusTopEnd="12dp"
+                            app:boxCornerRadiusBottomStart="12dp"
+                            app:boxCornerRadiusBottomEnd="12dp"
+                            app:startIconDrawable="@drawable/ic_percent"
+                            app:startIconTint="@color/settings_title_text"
+                            app:suffixText="% per annum"
+                            app:suffixTextColor="@color/settings_section_text"
+                            tools:ignore="HardcodedText">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/etLoan2Rate"
+                                android:layout_width="match_parent"
+                                android:layout_height="56dp"
+                                android:inputType="numberDecimal"
+                                android:textSize="16sp"
+                                android:fontFamily="sans-serif" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="20dp"
+                            android:hint="Loan Duration"
+                            app:boxStrokeColor="@color/settings_title_text"
+                            app:hintTextColor="@color/settings_section_text"
+                            app:boxBackgroundMode="outline"
+                            app:boxCornerRadiusTopStart="12dp"
+                            app:boxCornerRadiusTopEnd="12dp"
+                            app:boxCornerRadiusBottomStart="12dp"
+                            app:boxCornerRadiusBottomEnd="12dp"
+                            app:startIconDrawable="@drawable/ic_calendar"
+                            app:startIconTint="@color/settings_title_text"
+                            app:suffixText="months"
+                            app:suffixTextColor="@color/settings_section_text"
+                            tools:ignore="HardcodedText">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/etLoan2Tenure"
+                                android:layout_width="match_parent"
+                                android:layout_height="56dp"
+                                android:inputType="number"
+                                android:textSize="16sp"
+                                android:fontFamily="sans-serif" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                        <!-- Results Section -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:background="@drawable/result_section_bg"
+                            android:padding="16dp"
+                            android:layout_marginBottom="8dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Monthly EMI"
+                                android:textColor="@color/settings_subtitle_text"
+                                android:textSize="12sp"
+                                android:layout_marginBottom="4dp"
+                                android:fontFamily="sans-serif"
+                                tools:ignore="HardcodedText" />
+
+                            <TextView
+                                android:id="@+id/tvLoan2Emi"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="৳ 0.00"
+                                android:textColor="@color/settings_title_text"
+                                android:textSize="20sp"
+                                android:textStyle="bold"
+                                android:layout_marginBottom="12dp"
+                                android:fontFamily="sans-serif-medium"
+                                tools:ignore="HardcodedText" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                tools:ignore="DisableBaselineAlignment">
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Total Payment"
+                                        android:textColor="@color/settings_subtitle_text"
+                                        android:textSize="11sp"
+                                        android:layout_marginBottom="2dp"
+                                        android:fontFamily="sans-serif"
+                                        tools:ignore="HardcodedText" />
+
+                                    <TextView
+                                        android:id="@+id/tvLoan2Total"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="৳ 0.00"
+                                        android:textColor="@color/settings_title_text"
+                                        android:textSize="14sp"
+                                        android:fontFamily="sans-serif"
+                                        tools:ignore="HardcodedText" />
+
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:orientation="vertical"
+                                    android:gravity="end">
+
+                                    <TextView
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="Total Interest"
+                                        android:textColor="@color/settings_subtitle_text"
+                                        android:textSize="11sp"
+                                        android:layout_marginBottom="2dp"
+                                        android:fontFamily="sans-serif"
+                                        tools:ignore="HardcodedText" />
+
+                                    <TextView
+                                        android:id="@+id/tvLoan2Interest"
+                                        android:layout_width="wrap_content"
+                                        android:layout_height="wrap_content"
+                                        android:text="৳ 0.00"
+                                        android:textColor="@color/settings_title_text"
+                                        android:textSize="14sp"
+                                        android:fontFamily="sans-serif"
+                                        tools:ignore="HardcodedText" />
+
+                                </LinearLayout>
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+            </LinearLayout>
+        </HorizontalScrollView>
+
+            <!-- Action Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnReset"
+                    android:layout_width="0dp"
+                    android:layout_height="48dp"
+                    android:layout_weight="1"
+                    android:text="Reset"
+                    android:textColor="#fff"
+                    android:textSize="12sp"
+                    android:background="@drawable/radio_group_bg"
+                    android:layout_marginEnd="8dp"
+                    android:textAllCaps="false"
+                    tools:ignore="HardcodedText,VisualLintButtonSize" />
+
+            <Button
+                android:id="@+id/btnCompare"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="1dp"
+                android:layout_weight="1"
+                android:background="@drawable/radio_group_bg"
+                android:text="Compare Loans"
+                android:textSize="12sp"
+                android:textAllCaps="false"
+                android:textColor="#FFFFFF"
+                tools:ignore="ButtonStyle,DuplicateSpeakableTextCheck,HardcodedText,TextContrastCheck,VisualLintButtonSize" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

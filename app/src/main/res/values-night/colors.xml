@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Main Activity Colors for Dark Mode -->
+    <color name="main_background_color">#121212</color>
+    <color name="divider_color">#333333</color>
+
+    <!-- Settings Colors for Dark Mode -->
+    <color name="settings_title_text">#64B5F6</color>
+    <color name="settings_section_text">#B0BEC5</color>
+    <color name="settings_subtitle_text">#90A4AE</color>
+    <color name="settings_card_background">#1E1E1E</color>
+    <color name="settings_icon_color">#64B5F6</color>
+    <color name="settings_shadow_color">#40000000</color>
+    <color name="switch_thumb_color">#64B5F6</color>
+    <color name="switch_track_color">#1565C0</color>
+    
+    <!-- Result Section Colors for Dark Mode -->
+    <color name="result_section_background">#2D2D2D</color>
+    <color name="result_section_stroke">#424242</color>
+    
+    <!-- Recommendation/Winner Card Colors for Dark Mode -->
+    <color name="recommendation_card_bg">#1B3A1C</color>
+    <color name="recommendation_icon_color">#4CAF50</color>
+    <color name="recommendation_title_color">#4CAF50</color>
+    <color name="recommendation_text_color">#81C784</color>
+    
+    <!-- Comparison Item Background Colors for Dark Mode -->
+    <color name="comparison_item_background">#2D2D2D</color>
+    <color name="comparison_item_stroke">#424242</color>
+    <color name="circle_background">#40FFFFFF</color>
+    
+    <!-- Loan Details Section Colors for Dark Mode -->
+    <color name="loan_detail_icon_tint">#90A4AE</color>
+    <color name="loan_detail_label_text">#B0BEC5</color>
+    <color name="loan_detail_value_text">@color/settings_title_text</color>
+    <color name="loan_detail_interest_value">#EF5350</color>
+    <color name="loan_detail_fee_value">#90A4AE</color>
+    <color name="total_payment_card_bg">#1A237E</color>
+    <color name="total_payment_icon_tint">#64B5F6</color>
+    <color name="total_payment_text">#64B5F6</color>
+    <color name="breakdown_item_background">#2D2D2D</color>
+</resources>

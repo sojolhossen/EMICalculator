@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp">
+
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_calculator"
+        app:tint="@color/settings_icon_color"
+        android:layout_marginBottom="16dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="No Amortization Data"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@color/settings_title_text"
+        android:layout_marginBottom="8dp"
+        android:fontFamily="sans-serif-medium"
+        tools:ignore="HardcodedText" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Use the + button to create a new schedule"
+        android:textSize="14sp"
+        android:textColor="@color/settings_subtitle_text"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"
+        android:fontFamily="sans-serif"
+        tools:ignore="HardcodedText" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="💡 Tip: You can also access this from Settings → Amortization Schedule"
+        android:textSize="12sp"
+        android:textColor="@color/settings_section_text"
+        android:gravity="center"
+        android:padding="12dp"
+        android:layout_marginTop="16dp"
+        android:fontFamily="sans-serif"
+        tools:ignore="HardcodedText" />
+
+</LinearLayout>

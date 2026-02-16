@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EMI Calculator</string>
+    <string name="app_version_label">App Version: %1$s</string>
+
+    <string name="title_main">EMI Calculator</string>
+    <string name="label_loan_amount">Loan Amount</string>
+    <string name="label_interest_rate">Interest Rate (%)</string>
+    <string name="label_loan_tenure">Loan Tenure</string>
+    <string name="hint_amount">Loan Amount</string>
+    <string name="hint_interest">Interest Rate (%)</string>
+    <string name="hint_tenure">Tenure</string>
+    <string name="label_years">Years</string>
+    <string name="label_months">Months</string>
+
+    <string name="btn_calculate">Calculate EMI</string>
+    <string name="btn_reset">Reset Fields</string>
+    <string name="err_empty_fields">Please enter all values</string>
+
+    <string name="label_emi">Monthly EMI</string>
+    <string name="label_total_interest">Total Interest</string>
+    <string name="label_total_payment">Total Payable</string>
+    <string name="chart_center_text">Breakdown</string>
+
+    <string name="title_settings">Settings</string>
+    <string name="btn_share">Share with Friends</string>
+    <string name="btn_rate">Rate Us on Play Store</string>
+    <string name="btn_feedback">Feedback &amp; Help</string>
+    <string name="btn_privacy">Privacy Policy</string>
+    <string name="btn_about">About App</string>
+
+    <string name="share_text">Download this awesome EMI Calculator App: https://play.google.com/store/apps/details?id=</string>
+    <string name="feedback_subject">Feedback for EMI Calculator</string>
+    <string name="privacy_policy_url">https://your-privacy-policy-link.com</string>
+
+    <string name="desc_back_button">Go Back</string>
+    <string name="desc_settings_icon">Open Settings</string>
+    <string name="format_bd">৳ %1$s Taka Only</string>
+    <string name="format_usa">$ %1$s Dollars Only</string>
+    <string name="format_euro">€ %1$s Euro Only</string>
+    <string name="error_large_amount">Amount too large</string>
+
+
+
+    <string-array name="tenure_options">
+        <item>Year</item>
+        <item>Month</item>
+    </string-array>
+
+</resources>
